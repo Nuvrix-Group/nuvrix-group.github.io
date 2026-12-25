@@ -1,0 +1,55 @@
+LICENÇA DE USO RESERVADO
+Página da Nuvrix Group
+
+Copyright (c) 2026 Nuvrix Group (https://github.com/Nuvrix-Group)
+Todos os direitos reservados.
+
+Este código pertence à Nuvrix Group. Não é software livre nem de código
+aberto. Só a Nuvrix Group e as pessoas que fazem parte dela podem usar.
+
+1. Quem pode usar
+   - A Nuvrix Group, sem limite.
+   - As pessoas que fazem parte da Nuvrix Group, nos trabalhos da Nuvrix
+     Group e enquanto fizerem parte dela. Isso não dá a ninguém, sozinho,
+     o direito de vender, ceder ou licenciar o código.
+
+2. O que ninguém mais pode fazer sem autorização da Nuvrix Group, por escrito
+   - Usar o código, inteiro ou em parte, em outro projeto, loja, empresa ou
+     produto, com ou sem lucro.
+   - Copiar, modificar ou criar outro site ou sistema a partir dele.
+   - Instalar, hospedar ou publicar em qualquer endereço.
+   - Distribuir, vender, alugar ou passar a licença adiante.
+   - Apresentar o código como de outra autoria ou tirar os avisos de direitos.
+
+   Contrato assinado com a Nuvrix Group vale como autorização, nos limites
+   dele.
+
+3. GitHub
+   Se este repositório estiver público, os termos do GitHub deixam qualquer
+   usuário ver o código e fazer fork dele dentro do GitHub. Esta licença não
+   dá nenhum direito além desse.
+
+4. Partes de outros autores
+   Seguem as licenças próprias, e nada aqui as restringe:
+   - GSAP e ScrollTrigger, em vendor/: licença padrão da GSAP
+     (https://gsap.com/standard-license);
+   - fontes Montserrat e Figtree, abertas pelo Google Fonts: SIL Open Font
+     License 1.1;
+   - fotos do Unsplash que aparecem nas telas dos projetos, em img/: licença
+     do Unsplash;
+   - nome e logo do WhatsApp: marca da Meta.
+
+5. Garantia
+   O código é entregue como está, sem garantia de funcionamento.
+
+6. Lei
+   O código é protegido no Brasil pela Lei 9.609/1998 (programas de computador)
+   e pela Lei 9.610/1998 (direitos autorais).
+
+------------------------------------------------------------------------------
+
+English summary: all rights reserved by Nuvrix Group. This is not open source.
+Only Nuvrix Group and its members, for Nuvrix Group work, may use this code. No
+one else may use, copy, modify, host, distribute or sell it, in whole or in
+part, without prior written permission from Nuvrix Group. Third-party parts
+(GSAP, Montserrat and Figtree fonts, Unsplash photos, WhatsApp trademark) keep their own terms. The Portuguese text prevails.
