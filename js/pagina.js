@@ -2,11 +2,13 @@
 /* Movimento da página e a troca de preço ao vivo. Sem este arquivo a página continua completa. */
 (function () {
   'use strict';
-  /* Número da Nuvrix com DDI e DDD, só números (ex.: 5588999999999). Vazio: o WhatsApp abre a lista de contatos. */
-  const NUMERO = '';
   const raiz = document.documentElement, calmo = raiz.classList.contains('calmo'), g = window.gsap, ST = window.ScrollTrigger, C = window.Cena;
   const $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)], lim = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
-  if (NUMERO) $$('a[href^="https://wa.me/"]').forEach((a) => { a.href = a.href.replace('wa.me/?', `wa.me/${NUMERO}?`); });
+
+  /* ---------- copiar o e-mail: serve a quem não tem programa de e-mail aberto ---------- */
+  const copiar = $('.endereco button'); let volta = 0;
+  if (copiar && navigator.clipboard) { copiar.hidden = false; copiar.addEventListener('click', () => navigator.clipboard.writeText($('.endereco span').textContent).then(() => { copiar.textContent = 'Copiado'; clearTimeout(volta); volta = setTimeout(() => { copiar.textContent = 'Copiar'; }, 2400); }, () => {})); }
+
   const corteDe = () => parseFloat(getComputedStyle(raiz).getPropertyValue('--corte')) / 100 * innerWidth;
   const voo = () => !calmo && !raiz.classList.contains('sem-3d');
 
